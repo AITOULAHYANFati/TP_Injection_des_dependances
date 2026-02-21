@@ -1,0 +1,2 @@
+net.aitoulahyan.dao.DaoImplV2
+net.aitoulahyan.metier.MetierImpl
